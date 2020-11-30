@@ -31,15 +31,16 @@ From GitHub:
   * `python setup.py develop`
 * Install [NovelaNeuro/ndx-franklab-novela](https://github.com/NovelaNeuro/ndx-franklab-novela)
 * Install [Labbox-ephys](https://github.com/laboratorybox/labbox-ephys)
+  * `setup.py` is in the `python` subfolder
 
 Notes
 * Add environment variables (e.g. in `~/.bashrc`)
-  * export LABBOX_EPHYS_DATA_DIR="/stelmo/nwb/"
-  * export NWB_DATAJOINT_BASE_DIR="/stelmo/nwb/"
-  * export KACHERY_STORAGE_DIR="/stelmo/nwb/kachery-storage"
-  * export KACHERY_P2P_API_PORT="<some port number>"
-  * export KACHERY_P2P_CONFIG_DIR="/your-home-directory/.kachery-p2p"
-  * export DJ_SUPPORT_FILEPATH_MANAGEMENT=true
+  * `export LABBOX_EPHYS_DATA_DIR="/stelmo/nwb/"`
+  * `export NWB_DATAJOINT_BASE_DIR="/stelmo/nwb/"`
+  * `export KACHERY_STORAGE_DIR="/stelmo/nwb/kachery-storage"`
+  * `export KACHERY_P2P_API_PORT="some-port-number"`
+  * `export KACHERY_P2P_CONFIG_DIR="/your-home-directory/.kachery-p2p"`
+  * `export DJ_SUPPORT_FILEPATH_MANAGEMENT=true`
 
 Troubleshooting common problems
 * If cannot connect to dj, then downgrade pymysql to 0.9.2
