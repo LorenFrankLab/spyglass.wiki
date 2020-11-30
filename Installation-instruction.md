@@ -45,12 +45,12 @@ Troubleshooting common problems
 * If cannot connect to dj, then downgrade pymysql to 0.9.2
 * If cannot write nwb, then downgrade h5py to 2.10.0
 * If stall during spikesorting, then install [ml_ms4alg from our fork](https://github.com/LorenFrankLab/ml_ms4alg) and upgrade numpy to 1.19.4
-* If cannot get waveforms, downgrade following packages to these versions:
-spikecomparison           0.3.0                    pypi_0    pypi
-spikeextractors           0.9.1                    pypi_0    pypi
-spikefeatures             0.1.1                    pypi_0    pypi
-spikeinterface            0.10.0                   pypi_0    pypi
-spikemetrics              0.2.2                    pypi_0    pypi
-spikesorters              0.4.2                    pypi_0    pypi
-spiketoolkit              0.7.0                    pypi_0    pypi
-spikewidgets              0.5.0                    pypi_0    pypi
+* If cannot get waveforms, downgrade following packages to these versions:  
+spikecomparison           0.3.0                    pypi_0    pypi  
+spikeextractors           0.9.1                    pypi_0    pypi  
+spikefeatures             0.1.1                    pypi_0    pypi  
+spikeinterface            0.10.0                   pypi_0    pypi  
+spikemetrics              0.2.2                    pypi_0    pypi  
+spikesorters              0.4.2                    pypi_0    pypi  
+spiketoolkit              0.7.0                    pypi_0    pypi  
+spikewidgets              0.5.0                    pypi_0    pypi  
