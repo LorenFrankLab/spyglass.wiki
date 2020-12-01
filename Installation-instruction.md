@@ -31,6 +31,7 @@ From GitHub:
   * `python setup.py develop`
 * Install [NovelaNeuro/ndx-franklab-novela](https://github.com/NovelaNeuro/ndx-franklab-novela)
 * Install [Labbox-ephys](https://github.com/laboratorybox/labbox-ephys)
+  * install the launcher as well as the package
   * `setup.py` is in the `python` subfolder
 
 Notes
