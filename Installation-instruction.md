@@ -13,7 +13,7 @@ Create a conda environment
 
 From Anaconda / PyPI:
 * Install nodejs
-  * `conda install -c conda-forge nodejs`
+  * `conda install nodejs -c conda-forge --repodata-fn=repodata.json`
 * Install jupyterlab
   * `conda install -c conda-forge jupyterlab`
 * Install hither
