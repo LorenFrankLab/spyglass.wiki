@@ -6,12 +6,12 @@ _as of Nov 2020; will be cleaned up in the future_
   * test with: `docker run --rm hello-world`
 
 ### Database access 
-* Ask Loren for access to `lmf-db.cin.ucsf.edu` server, where the Datajoint database lives
+* Ask Loren for mysql access to `lmf-db.cin.ucsf.edu`
 
 ### Create a conda environment
 * `conda env create --name nwb_datajoint python==3.8`
 
-#### From Anaconda / PyPI:
+### From Anaconda / PyPI:
 * Install nodejs
   * `conda install nodejs -c conda-forge --repodata-fn=repodata.json`
 * Install jupyterlab
@@ -48,11 +48,11 @@ _as of Nov 2020; will be cleaned up in the future_
 * If cannot write nwb, then downgrade h5py to 2.10.0
 * If stall during spikesorting, then install [ml_ms4alg from our fork](https://github.com/LorenFrankLab/ml_ms4alg) and upgrade numpy to 1.19.4
 * If cannot get waveforms, downgrade following packages to these versions:  
-spikecomparison           0.3.0                    pypi_0    pypi  
-spikeextractors           0.9.1                    pypi_0    pypi  
-spikefeatures             0.1.1                    pypi_0    pypi  
-spikeinterface            0.10.0                   pypi_0    pypi  
-spikemetrics              0.2.2                    pypi_0    pypi  
-spikesorters              0.4.2                    pypi_0    pypi  
-spiketoolkit              0.7.0                    pypi_0    pypi  
-spikewidgets              0.5.0                    pypi_0    pypi  
+spikecomparison           0.3.0        
+spikeextractors           0.9.1        
+spikefeatures             0.1.1        
+spikeinterface            0.10.0       
+spikemetrics              0.2.2        
+spikesorters              0.4.2        
+spiketoolkit              0.7.0        
+spikewidgets              0.5.0        
