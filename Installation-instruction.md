@@ -24,7 +24,6 @@ _as of Nov 2020; will be cleaned up in the future_
   * `pip install ml_ms4alg`
 * Install datajoint
   * `pip install datajoint`
-  * [Change your password](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_initial_setup.py) for accessing datajoint database and [set up external stores](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_stores_setup.py) 
 
 ### From GitHub:
 * Install [LorenFrankLab/nwb_datajoint](https://github.com/LorenFrankLab/nwb_datajoint)
@@ -34,14 +33,17 @@ _as of Nov 2020; will be cleaned up in the future_
   * install the launcher as well as the package
   * `setup.py` is in the `python` subfolder
 
+### Configure Datajoint
+  * [Change your password](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_initial_setup.py) for accessing Datajoint database and [set up external stores](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_stores_setup.py). Should need to run these only once. 
+
 ### Notes
 * Add environment variables (e.g. in `~/.bashrc`)
   * `export LABBOX_EPHYS_DATA_DIR="/stelmo/nwb/"`
   * `export NWB_DATAJOINT_BASE_DIR="/stelmo/nwb/"`
   * `export KACHERY_STORAGE_DIR="/stelmo/nwb/kachery-storage"`
-  * `export KACHERY_P2P_API_PORT="some-port-number"`
   * `export KACHERY_P2P_CONFIG_DIR="/your-home-directory/.kachery-p2p"`
   * `export DJ_SUPPORT_FILEPATH_MANAGEMENT=true`
+  * `export KACHERY_P2P_API_PORT="some-port-number"` (this is optional)
 
 ### Troubleshooting common problems
 * If cannot connect to dj, then downgrade pymysql to 0.9.2
