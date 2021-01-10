@@ -38,7 +38,7 @@ _as of Nov 2020; will be cleaned up in the future_
   * [Change your password](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_initial_setup.py) for accessing Datajoint database and [set up external stores](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_stores_setup.py). Should need to run these only once. 
 
 ### Notes
-* Add environment variables (e.g. in `~/.bashrc`); note that these are assuming you're on one of the lab's servers and processing DJ from there
+* Add environment variables (e.g. in `~/.bashrc`); note that these assume that you're interacting with DJ database from one of the lab's servers (e.g. virgas)
   * `export LABBOX_EPHYS_DATA_DIR="/stelmo/nwb/"`
   * `export NWB_DATAJOINT_BASE_DIR="/stelmo/nwb/"`
   * `export KACHERY_STORAGE_DIR="/stelmo/nwb/kachery-storage"`
