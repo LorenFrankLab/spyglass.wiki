@@ -2,7 +2,7 @@ _as of Nov 2020; will be cleaned up in the future_
 
 ### Docker
 * Install [Docker](https://docs.docker.com/get-docker/)  
-  * Enable running docker without `sudo` (if running on lab server, ask Loren to add you to the `docker` group)
+  * Enable running docker without `sudo` (see [this](https://docs.docker.com/engine/install/linux-postinstall/); if running on lab server and don't have `sudo` privilege, ask Loren)
   * test with: `docker run --rm hello-world`
 
 ### Database access 
@@ -44,6 +44,8 @@ _as of Nov 2020; will be cleaned up in the future_
   * `export KACHERY_P2P_CONFIG_DIR="/your-home-directory/.kachery-p2p"`
   * `export DJ_SUPPORT_FILEPATH_MANAGEMENT=true`
   * `export KACHERY_P2P_API_PORT="some-port-number"` (this is optional)
+* For curation with the web GUI, you must be running kachery-p2p daemon and labbox-ephys in the background
+  * 
 
 ### Troubleshooting common problems
 * If cannot connect to dj, then downgrade pymysql to 0.9.2
