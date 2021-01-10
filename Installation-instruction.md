@@ -7,6 +7,7 @@ _as of Nov 2020; will be cleaned up in the future_
 
 ### Database access 
 * Ask Loren for mysql access to `lmf-db.cin.ucsf.edu`
+* If you're looking to practice (recommended if starting out), you can use your own database (see [this](https://tutorials.datajoint.io/setting-up/get-database.html))
 
 ### Create a conda environment
 * `conda env create --name nwb_datajoint python==3.8`
@@ -37,7 +38,7 @@ _as of Nov 2020; will be cleaned up in the future_
   * [Change your password](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_initial_setup.py) for accessing Datajoint database and [set up external stores](https://github.com/LorenFrankLab/nwb_datajoint/blob/develop_nwbraw/franklab_scripts/franklab_dj_stores_setup.py). Should need to run these only once. 
 
 ### Notes
-* Add environment variables (e.g. in `~/.bashrc`)
+* Add environment variables (e.g. in `~/.bashrc`); note that these are assuming you're on one of the lab's servers and processing DJ from there
   * `export LABBOX_EPHYS_DATA_DIR="/stelmo/nwb/"`
   * `export NWB_DATAJOINT_BASE_DIR="/stelmo/nwb/"`
   * `export KACHERY_STORAGE_DIR="/stelmo/nwb/kachery-storage"`
@@ -45,7 +46,8 @@ _as of Nov 2020; will be cleaned up in the future_
   * `export DJ_SUPPORT_FILEPATH_MANAGEMENT=true`
   * `export KACHERY_P2P_API_PORT="some-port-number"` (this is optional)
 * For curation with the web GUI, you must be running kachery-p2p daemon and labbox-ephys in the background
-  * 
+  * `kachery-p2p-start-daemon --label franklab --config https://gist.githubusercontent.com/khl02007/b3a092ba3e590946480fb1267964a053/raw/f05eda4789e61980ce630b23ed38a7593f58a7d9/franklab_kachery-p2p_config.yaml`
+  * for labbox, see instruction [here](https://github.com/laboratorybox/labbox-ephys)
 
 ### Troubleshooting common problems
 * If cannot connect to dj, then downgrade pymysql to 0.9.2
