@@ -46,8 +46,9 @@ _as of Nov 2020; will be cleaned up in the future_
   * `export DJ_SUPPORT_FILEPATH_MANAGEMENT=true`
   * `export KACHERY_P2P_API_PORT="some-port-number"` (this is optional)
 * For curation with the web GUI, you must be running kachery-p2p daemon and labbox-ephys in the background
-  * `kachery-p2p-start-daemon --label franklab --config https://gist.githubusercontent.com/khl02007/b3a092ba3e590946480fb1267964a053/raw/f05eda4789e61980ce630b23ed38a7593f58a7d9/franklab_kachery-p2p_config.yaml`
-  * for labbox, see instruction [here](https://github.com/laboratorybox/labbox-ephys)
+  * kachery-p2p: `kachery-p2p-start-daemon --label franklab --config https://gist.githubusercontent.com/khl02007/b3a092ba3e590946480fb1267964a053/raw/f05eda4789e61980ce630b23ed38a7593f58a7d9/franklab_kachery-p2p_config.yaml`
+  * labbox: see instruction [here](https://github.com/laboratorybox/labbox-ephys)
+  * if running jupyter widget, see instruction [here](https://github.com/laboratorybox/labbox-ephys/blob/master/doc/labbox_ephys_widgets_jp.md)
 
 ### Troubleshooting common problems
 * If cannot connect to dj, then downgrade pymysql to 0.9.2
